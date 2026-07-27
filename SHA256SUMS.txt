@@ -1,0 +1,17 @@
+300b0cc90e4de777197ae2d012734574183895376bb96905a91355ffd6f12d42  ./esp32-bit-pirate-atom-lite-s3-upstream.bin
+ed026426634e9f3b92eb9772c569971f75c55f3490043f95a0e93d6a036730e9  ./esp32-bit-pirate-cardputer-adv-upstream.bin
+15fcb020eee70cf919a7c6e2a0ecbc48a77093c9e6ad2df7bd5f5405c1566513  ./esp32-bit-pirate-cardputer-upstream.bin
+31c490003a901aa3fa886c3d1c7207fc12a2756ff7b2c03c6ae0407eb4427a55  ./esp32-bit-pirate-custom-upstream.bin
+a504c7d27e10ea28811bfa7dc4e61d3e4928f3167929ea693a58eb7a321c060e  ./esp32-bit-pirate-heltec_wifi_lora_32_V3-upstream.bin
+e7929d5a088c797b0a32a628f3d562c0523cbb018c884081065227476b61c04b  ./esp32-bit-pirate-heltec_wifi_lora_32_V4-upstream.bin
+d6675f862a47461912fcf8e717f9e4583e7e48e045bfbbb5501d0d1d957c08d6  ./esp32-bit-pirate-m5stack-stamps3-upstream.bin
+fd477ab063510dad9c2845393badcbdb989113aa79161bb52e2f10ca17c97ebc  ./esp32-bit-pirate-m5stack-sticks3-upstream.bin
+70d0035d51febae95b52f070ade48793345693de8eefb0ebb5d3b0e19da9ecc5  ./esp32-bit-pirate-s3-devkit-n16-r8-upstream.bin
+63563edb1c3f4b7ceb4540bca5bce267289706b3b23ad8022903e5a63f4e03c2  ./esp32-bit-pirate-s3-devkit-upstream.bin
+6c2537e068e127b28552f285437de7387e3a12f42c836f409ef50255f5b40de0  ./esp32-bit-pirate-t-display-s3-upstream.bin
+85f899527c4a986583ad4967b8b6a76e8882a1163cc03d66bb3c108d4050946e  ./esp32-bit-pirate-t-embed-s3-cc1101-upstream.bin
+5df9f181f93b6c553b3408283ed622c8f290a1dcf9dfc03afd94169e8b667c82  ./esp32-bit-pirate-t-embed-s3-cc1101plus-upstream.bin
+6cc01d663ec94727563e4870642cc2030b26cb20263887d03ca0a4ae73c9c876  ./esp32-bit-pirate-t-embed-s3-upstream.bin
+da425ba43c1e8cb78f3bc71c6caefd9d6a2e8d2a4fe571f9fe761f8991a7b58e  ./esp32-bit-pirate-vision-master-t190-upstream.bin
+198c265838e1c4ff7d7c94766a27e276bc311153c9b3dfaa5144ea6ab7af5993  ./esp32-bit-pirate-waveshare-s3-geek-upstream.bin
+c1196917ff6b2b4050234aeb534cb9d1fe233b9f7d89fcc6ac4df48654349caa  ./esp32-bit-pirate-xiao-esp32s3-upstream.bin
