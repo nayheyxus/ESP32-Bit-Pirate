@@ -8,8 +8,8 @@
 // This file maps simple PlatformIO build flags to the generic board layer.
 // Users should normally edit platformio.ini only.
 
-#if defined(CUSTOM_DISPLAY_DRIVER_ST7789_SPI) && defined(CUSTOM_DISPLAY_DRIVER_ST7789_PARALLEL)
-  #error "Select only one custom display driver: ST7789_SPI or ST7789_PARALLEL"
+#if defined(CUSTOM_DISPLAY_DRIVER_ST7789_SPI) + defined(CUSTOM_DISPLAY_DRIVER_ST7789_PARALLEL) + defined(CUSTOM_DISPLAY_DRIVER_ILI9341_SPI) > 1
+  #error "Select only one custom display driver: ST7789_SPI, ST7789_PARALLEL, or ILI9341_SPI"
 #endif
 
 #ifndef CUSTOM_INPUT_BUTTON_PIN
@@ -126,7 +126,7 @@
 #endif
 
 // -----------------------------------------------------------------------------
-// Display SPI bus pins - used by SPI display drivers, currently ST7789 SPI.
+// Display SPI bus pins - used by SPI display drivers (ST7789 SPI and ILI9341 SPI).
 // -----------------------------------------------------------------------------
 #ifndef CUSTOM_DISPLAY_SPI_MISO
   #ifdef CUSTOM_DISPLAY_PIN_MISO

@@ -10,6 +10,8 @@
   #include "Boards/Common/Views/St7789SpiDeviceView.h"
 #elif defined(CUSTOM_DISPLAY_DRIVER_ST7789_PARALLEL)
   #include "Boards/Common/Views/St7789ParallelDeviceView.h"
+#elif defined(CUSTOM_DISPLAY_DRIVER_ILI9341_SPI)
+  #include "Boards/Common/Views/Ili9341SpiDeviceView.h"
 #else
   #include "Boards/Common/Views/NoScreenDeviceView.h"
 #endif
@@ -32,6 +34,10 @@ private:
     static St7789ParallelConfig createDisplayConfig();
     St7789ParallelConfig displayConfig;
     St7789ParallelDeviceView deviceView;
+#elif defined(CUSTOM_DISPLAY_DRIVER_ILI9341_SPI)
+    static Ili9341SpiConfig createDisplayConfig();
+    Ili9341SpiConfig displayConfig;
+    Ili9341SpiDeviceView deviceView;
 #else
     NoScreenDeviceView deviceView;
 #endif
