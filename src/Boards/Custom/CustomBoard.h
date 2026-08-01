@@ -3,8 +3,13 @@
 #ifdef DEVICE_CUSTOM
 
 #include "Boards/Custom/CustomBoardConfig.h"
-#include "Boards/Custom/CustomInput.h"
 #include "Boards/Common/Serial/BoardHostSerial.h"
+
+#if defined(CUSTOM_TOUCH_DRIVER_FT5X06)
+  #include "Boards/Custom/CustomTouchInput.h"
+#else
+  #include "Boards/Custom/CustomInput.h"
+#endif
 
 #if defined(CUSTOM_DISPLAY_DRIVER_ST7789_SPI)
   #include "Boards/Common/Views/St7789SpiDeviceView.h"
@@ -43,7 +48,12 @@ private:
 #endif
 
     BoardHostSerial hostSerial;
+
+#if defined(CUSTOM_TOUCH_DRIVER_FT5X06)
+    CustomTouchInput deviceInput;
+#else
     CustomInput deviceInput;
+#endif
 };
 
 #endif

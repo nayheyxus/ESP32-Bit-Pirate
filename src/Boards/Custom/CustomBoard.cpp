@@ -124,7 +124,13 @@ Ili9341SpiConfig CustomBoard::createDisplayConfig() {
 
 CustomBoard::CustomBoard()
     : displayConfig(createDisplayConfig()),
-      deviceView(displayConfig) {}
+      deviceView(displayConfig),
+#if defined(CUSTOM_TOUCH_DRIVER_FT5X06)
+      deviceInput(deviceView.getScreen())
+#else
+      deviceInput()
+#endif
+      {}
 
 
 #else

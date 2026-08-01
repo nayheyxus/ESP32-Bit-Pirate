@@ -16,7 +16,9 @@ public:
         const std::string& title,
         const std::vector<std::string>& options,
         const std::string& description1 = "",
-        const std::string& description2 = ""
+        const std::string& description2 = "",
+        uint32_t timeoutMs = 0,
+        int defaultIndex = 0
     );
 
     int selectHeadless();
